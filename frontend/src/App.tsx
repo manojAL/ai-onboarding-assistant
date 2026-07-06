@@ -1,57 +1,70 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { Menu } from "lucide-react"
 import type { Message, Session, TaskStatus } from "./types"
-import { mockSessions } from "./data/mockMessages"
+import { fetchSessions, createSession, sendMessage, confirmTask, cancelTask } from "./api"
 import Sidebar from "./components/Sidebar"
 import ChatWindow from "./components/ChatWindow"
 import InputBar from "./components/InputBar"
 
 export default function App() {
-  const [sessions, setSessions] = useState<Session[]>(mockSessions)
-  const [activeId, setActiveId] = useState(mockSessions[0].id)
+  const [sessions, setSessions] = useState<Session[]>([])
+  const [activeId, setActiveId] = useState<string>("")
   const [sidebarOpen, setSidebarOpen] = useState(false)
+  const [loading, setLoading] = useState(true)
 
-  const activeSession = sessions.find((s) => s.id === activeId) ?? sessions[0]
+  // Load real sessions from the backend on first render.
+  // If there are none yet, create a fresh one so the UI always has something to show.
+  useEffect(() => {
+    async function load() {
+      let loaded = await fetchSessions()
+      if (loaded.length === 0) {
+        const fresh = await createSession()
+        loaded = [fresh]
+      }
+      setSessions(loaded)
+      setActiveId(loaded[0].id)
+      setLoading(false)
+    }
+    load()
+  }, [])
 
-  // Update the messages of the active session with a transform function.
+  const activeSession = sessions.find((s) => s.id === activeId)
+
   function updateActiveMessages(fn: (messages: Message[]) => Message[]) {
     setSessions((prev) =>
       prev.map((s) => (s.id === activeId ? { ...s, messages: fn(s.messages) } : s)),
     )
   }
 
-  function handleSend(text: string) {
+  async function handleSend(text: string) {
+    // Show the user's message immediately (optimistic update)
     const userMessage: Message = { id: crypto.randomUUID(), role: "user", text }
-    // Mock assistant reply — no real backend.
-    const reply: Message = {
-      id: crypto.randomUUID(),
-      role: "assistant",
-      text: "Thanks! This is a demo, so I'm working with sample data — but in a live setup I'd answer your question or return a task card here.",
-    }
-    updateActiveMessages((messages) => [...messages, userMessage, reply])
+    updateActiveMessages((messages) => [...messages, userMessage])
+
+    // Ask the backend — it runs RAG + LLM and may return text or a task
+    const reply = await sendMessage(activeId, text)
+    updateActiveMessages((messages) => [...messages, reply])
   }
 
-  // Set a task's status (confirmed/cancelled) on a given message.
-  function setTaskStatus(messageId: string, status: TaskStatus) {
+  async function setTaskStatus(messageId: string, status: TaskStatus) {
+    // Update the UI immediately, then tell the backend to actually run it
     updateActiveMessages((messages) =>
       messages.map((m) =>
         m.id === messageId && m.task ? { ...m, task: { ...m.task, status } } : m,
       ),
     )
+    if (status === "confirmed") {
+      const resultMessage = await confirmTask(messageId)
+      if (resultMessage) {
+        updateActiveMessages((messages) => [...messages, resultMessage])
+      }
+    } else {
+      await cancelTask(messageId)
+    }
   }
 
-  function handleNewChat() {
-    const session: Session = {
-      id: crypto.randomUUID(),
-      title: "New chat",
-      messages: [
-        {
-          id: crypto.randomUUID(),
-          role: "assistant",
-          text: "Hi! I'm your onboarding assistant. Ask me anything about getting started, or ask me to schedule a meeting, request leave, set a reminder, and more.",
-        },
-      ],
-    }
+  async function handleNewChat() {
+    const session = await createSession()
     setSessions((prev) => [session, ...prev])
     setActiveId(session.id)
     setSidebarOpen(false)
@@ -60,6 +73,14 @@ export default function App() {
   function handleSelect(id: string) {
     setActiveId(id)
     setSidebarOpen(false)
+  }
+
+  if (loading || !activeSession) {
+    return (
+      <div className="flex h-full items-center justify-center bg-slate-100 text-sm text-slate-400">
+        Loading...
+      </div>
+    )
   }
 
   return (
@@ -74,7 +95,6 @@ export default function App() {
       />
 
       <main className="flex min-w-0 flex-1 flex-col">
-        {/* Top bar */}
         <header className="flex items-center gap-3 border-b border-slate-200 bg-white px-4 py-3 sm:px-6">
           <button
             aria-label="Open sidebar"

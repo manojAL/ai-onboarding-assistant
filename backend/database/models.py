@@ -135,3 +135,10 @@ def get_task_by_message_id(message_id):
     task = get_task(row["task_id"])
     task["id"] = row["task_id"]
     return task
+
+
+def get_session_id_for_message(message_id):
+    conn = get_connection()
+    row = conn.execute("SELECT session_id FROM messages WHERE id = ?", (message_id,)).fetchone()
+    conn.close()
+    return row["session_id"] if row else None

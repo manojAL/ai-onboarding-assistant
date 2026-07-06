@@ -14,7 +14,12 @@ CHUNK_OVERLAP = 50
 TOP_K = 3
 
 # --- LLM ---
-LLM_MODEL = "llama3.2:1b"   # run offline via: ollama pull llama3.2:1b
+# Get a free API key at https://console.groq.com/keys
+# Set it as an environment variable, don't hardcode it here:
+#   export GROQ_API_KEY="your-key-here"        (Mac/Linux)
+#   setx GROQ_API_KEY "your-key-here"           (Windows)
+GROQ_MODEL = "openai/gpt-oss-20b"   # more reliable tool calling than llama-3.1-8b-instant
+OPENWEATHER_API_KEY_NOTE = "Get a free key at https://openweathermap.org/api"
 
 # --- Database ---
 DB_PATH = os.path.join(BASE_DIR, "database", "onboarding.db")

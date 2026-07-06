@@ -2,4 +2,6 @@ flask
 flask-cors
 sentence-transformers
 chromadb
-ollama
+groq
+python-dotenv
+requests

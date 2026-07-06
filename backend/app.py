@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 
@@ -5,10 +8,10 @@ import config
 from database.db import init_db
 from database import models
 from rag.vector_store import retrieve_context
-from llm.ollama_client import ask_llm
+from llm.groq_client import ask_llm
 from llm.prompt_builder import build_prompt
 from tasks.executor import build_task_from_tool_call
-from tasks.handlers import execute_task
+from tasks.handlers import execute_task, run_readonly_task
 
 app = Flask(__name__)
 CORS(app)  # allows the React dev server to call this API
@@ -46,6 +49,14 @@ def chat():
     # 4. Save + return the assistant's reply in the shape the frontend expects
     if result["type"] == "tool_call":
         task = build_task_from_tool_call(result["name"], result["arguments"])
+
+        # Read-only tasks (weather, holidays, task status) run immediately —
+        # no confirm button, so fetch the real result right now and show it
+        # as an extra field on the card.
+        if task.get("readOnly"):
+            outcome = run_readonly_task(result["name"], result["arguments"])
+            task["fields"].append({"label": "Result", "value": outcome})
+
         reply_text = f"Here's the {task['title'].lower()} I've prepared:"
         message = models.save_message(session_id, role="assistant", text=reply_text, task=task)
     else:
@@ -66,7 +77,11 @@ def confirm_task():
     models.update_task_status(task["id"], "confirmed")
     result_text = execute_task(task["type"], task["fields"])
 
-    return jsonify({"status": "confirmed", "result": result_text})
+    # Add the outcome as a new chat message so it actually shows up in the UI
+    session_id = models.get_session_id_for_message(message_id)
+    confirmation_message = models.save_message(session_id, role="assistant", text=result_text)
+
+    return jsonify({"status": "confirmed", "message": confirmation_message})
 
 
 @app.route("/api/tasks/cancel", methods=["POST"])
