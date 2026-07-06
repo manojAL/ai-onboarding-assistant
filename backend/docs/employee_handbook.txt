@@ -1,0 +1,40 @@
+NOVAWAVE TECHNOLOGIES — EMPLOYEE HANDBOOK
+
+1. WELCOME TO NOVAWAVE
+NovaWave Technologies was founded in 2015 in Austin, Texas, by Elena Cross and Marcus Idowu with a simple goal: make distributed teams feel like they are working in the same room. Today NovaWave builds cloud-based collaboration software used by over 4,000 companies worldwide, with primary offices in Austin, Bengaluru, and Lisbon, and a remote-first workforce spanning 22 countries. This handbook is your reference for how we operate, what is expected of you, and what you can expect from us. It applies to every full-time, part-time, and contract employee unless otherwise noted.
+
+2. EMPLOYMENT BASICS
+All new hires are classified as either "exempt" (salaried, not eligible for overtime) or "non-exempt" (hourly, eligible for overtime under local labor law). Your offer letter specifies your classification. Standard working hours are 9:00 AM to 6:00 PM in your local time zone, with a one-hour lunch break, though NovaWave operates on a flexible-hours policy: as long as you overlap at least four hours with your immediate team and complete your responsibilities, exact start and end times are up to you.
+
+Probationary period: all new employees undergo a 90-day probationary period during which either party may end employment with two weeks' notice. Performance check-ins occur at the 30, 60, and 90 day marks (see the separate Onboarding Plan document for details).
+
+3. CODE OF CONDUCT
+NovaWave employees are expected to:
+- Treat colleagues, clients, and vendors with respect regardless of role, seniority, background, or personal beliefs.
+- Avoid conflicts of interest; disclose any financial or personal relationship that could influence business decisions to your manager or the People team.
+- Protect confidential company and customer information both during and after employment.
+- Refrain from harassment, discrimination, or retaliation of any kind. Violations should be reported to peopleteam@novawave.example or through the anonymous ethics hotline at ethics.novawave.example.
+- Avoid using company resources (email, Slack, hardware) for illegal activity or unauthorized commercial ventures.
+
+Violations of the code of conduct are handled through a progressive discipline process: verbal warning, written warning, final written warning, and termination, though severe violations (harassment, theft, safety violations) may result in immediate termination regardless of prior history.
+
+4. DRESS CODE
+NovaWave has no formal dress code. Employees are expected to dress appropriately for their day — casual for regular work days, business casual for client-facing meetings or investor presentations. Video call backgrounds should be professional and free of distracting or inappropriate content when on client calls.
+
+5. WORKPLACE FLEXIBILITY
+NovaWave offers three working arrangements: fully remote, hybrid (minimum 2 days per week in an office for those near Austin, Bengaluru, or Lisbon), and fully in-office. Your arrangement is set during hiring and can be changed by discussing with your manager and submitting a Workplace Arrangement Change form to the People team, with changes taking effect the following pay cycle.
+
+6. EQUIPMENT AND EXPENSES
+NovaWave provides a laptop, monitor, and basic peripherals to every employee (see the IT Setup Guide for specifics). Remote employees receive a one-time $500 home office stipend during their first 60 days, and a further $150 per year for ongoing home office needs, both reimbursed through the Expensify system with receipts required for amounts over $25.
+
+7. PERFORMANCE REVIEWS
+Formal performance reviews occur twice yearly, in April and October. Reviews consider goal achievement (tracked in the internal OKR tool), peer feedback (collected via 360-degree review), and manager assessment. Compensation adjustments, where applicable, are typically communicated within four weeks of the October review cycle.
+
+8. TERMINATION AND RESIGNATION
+Employees wishing to resign should provide a minimum of two weeks' written notice to their manager and the People team, with four weeks preferred for roles above the senior manager level to allow for smoother transition planning. NovaWave conducts exit interviews for all departing employees to gather feedback on their experience.
+
+9. WORKPLACE SAFETY
+Office locations maintain first-aid kits, fire extinguishers, and posted evacuation routes. Any workplace injury, regardless of severity, must be reported to your office manager within 24 hours using the Incident Report form available on the internal People portal.
+
+10. AMENDMENTS
+This handbook is reviewed annually by the People team and may be updated at any time to reflect changes in law, company policy, or best practice. Employees will be notified of material changes via the company-wide Slack channel #company-announcements and via email.

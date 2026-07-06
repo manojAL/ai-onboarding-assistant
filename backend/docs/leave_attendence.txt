@@ -1,0 +1,38 @@
+NOVAWAVE TECHNOLOGIES — LEAVE AND ATTENDANCE POLICY
+
+1. OVERVIEW
+This policy covers all categories of leave available to NovaWave employees, how to request them, approval timelines, and how leave balances are tracked. All leave requests are submitted and tracked through the internal HR system, NovaHR, accessible at hr.novawave.example.
+
+2. ANNUAL / VACATION LEAVE
+Full-time employees accrue 22 days of paid vacation leave per calendar year, accrued monthly at a rate of approximately 1.83 days per month. Employees may carry over a maximum of 10 unused vacation days into the following year; any balance beyond that is forfeited on December 31st unless local law requires otherwise. Vacation requests should be submitted at least 5 business days in advance for single-day requests and 3 weeks in advance for requests longer than 5 consecutive days, to allow managers to plan coverage. Managers must approve or deny requests within 2 business days.
+
+3. SICK LEAVE
+Employees receive 12 days of paid sick leave per year, which does not carry over and resets each January 1st. For absences of 3 or more consecutive sick days, a doctor's note may be requested by the People team. Sick leave can also be used to care for an immediate family member under our Family Care provision, up to 5 days per year drawn from the same sick leave balance.
+
+4. CASUAL LEAVE
+Employees may take up to 6 casual leave days per year for personal matters not covered by other leave categories (e.g. moving homes, personal appointments). Casual leave requires only 1 business day of advance notice where possible, recognizing its often unplanned nature.
+
+5. PARENTAL LEAVE
+NovaWave provides 16 weeks of fully paid parental leave for the primary caregiver and 6 weeks of fully paid leave for the secondary caregiver, regardless of gender, applicable to birth, adoption, or foster placement. Parental leave must be taken within 12 months of the qualifying event and can be split into two blocks with manager approval. Employees on parental leave continue to accrue vacation leave and remain eligible for benefits during their leave period.
+
+6. BEREAVEMENT LEAVE
+Employees are entitled to 5 paid bereavement days for the loss of an immediate family member (spouse, child, parent, sibling) and 2 paid days for extended family (grandparent, aunt/uncle, in-law). Additional unpaid leave may be granted at manager discretion.
+
+7. PUBLIC HOLIDAYS
+NovaWave observes 11 public holidays per year based on the employee's home country/region, listed annually on the NovaHR portal by December 1st for the following year. Employees required to work on a public holiday due to business need receive a floating holiday to use at another time within the same quarter.
+
+8. UNPAID LEAVE / LEAVE OF ABSENCE
+Employees who have exhausted paid leave categories may request an unpaid leave of absence for up to 90 days, subject to manager and People team approval. Extended leaves beyond 90 days are evaluated on a case-by-case basis and may affect benefits continuation.
+
+9. ATTENDANCE AND PUNCTUALITY
+Given NovaWave's flexible-hours policy, "attendance" is measured by responsiveness and meeting participation rather than fixed clock-in times. Employees are expected to be reachable during their stated core hours (a minimum 4-hour overlap window with their team, set during onboarding) and to update their Slack status if stepping away for more than 30 minutes during core hours. Repeated unexplained unavailability during core hours without prior notice may be addressed through the standard performance conversation process outlined in the Employee Handbook.
+
+10. HOW TO REQUEST LEAVE
+Step 1: Log into NovaHR and navigate to the "Leave" tab.
+Step 2: Select leave type, start date, end date, and add an optional note.
+Step 3: Submit — your manager receives an automatic notification.
+Step 4: Once approved, the leave appears on the shared team calendar automatically.
+For urgent same-day sick leave, employees should message their manager directly on Slack and file the formal NovaHR entry retroactively within 24 hours.
+
+11. LEAVE BALANCE VISIBILITY
+Current leave balances for all categories are visible at any time on the NovaHR dashboard under "My Balances," updated in real time as requests are approved.

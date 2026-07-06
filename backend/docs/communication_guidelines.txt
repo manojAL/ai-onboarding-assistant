@@ -1,0 +1,42 @@
+NOVAWAVE TECHNOLOGIES — COMMUNICATION GUIDELINES
+
+1. PURPOSE
+As a remote-first, globally distributed company spanning 22 countries and multiple time zones, NovaWave relies heavily on written, asynchronous communication. This document sets expectations for how, where, and when to communicate to keep collaboration effective without requiring everyone to be online at the same time.
+
+2. CHOOSING THE RIGHT CHANNEL
+- Slack: quick questions, status updates, informal discussion, time-sensitive items needing same-day attention
+- Email: formal external communication, anything requiring a permanent record, communication with vendors or candidates
+- Notion: documentation, decisions, project plans, anything that should be discoverable later rather than scrolled past in a chat feed
+- Zoom/Google Meet: discussions requiring real-time back-and-forth, brainstorming, sensitive conversations (performance feedback, conflict resolution) that shouldn't happen over text
+- NovaHR: all formal HR-related requests (leave, benefits, policy questions)
+
+3. ASYNCHRONOUS-FIRST PRINCIPLES
+Default to writing a clear, complete message rather than scheduling a meeting when the topic doesn't require real-time discussion. Before scheduling a meeting, ask: "could this be a well-written Slack message or Notion doc instead?" When you do write asynchronously, over-explain rather than under-explain — provide full context assuming the reader has none, since colleagues in different time zones can't quickly ask a clarifying follow-up and get an immediate answer.
+
+4. RESPONSE TIME EXPECTATIONS
+- Slack direct messages: respond within your working hours, ideally within 4 hours; overnight messages don't require immediate response upon waking
+- Slack channel mentions (@here, @channel): no fixed expectation; use sparingly for genuinely time-sensitive items only
+- Email: respond within 1 business day
+- Do Not Disturb hours: employees are expected to set Slack "Do Not Disturb" for their non-working hours, and colleagues should respect this by not expecting responses during that window
+
+5. MEETING ETIQUETTE
+- All meetings must have a written agenda shared at least 24 hours in advance via the calendar invite description or a linked Notion doc
+- Meetings default to 25 or 50 minutes rather than 30 or 60, to build in a buffer between back-to-back calls
+- Recurring meetings must be re-justified quarterly — if there's no updated agenda for three consecutive occurrences, the meeting should be cancelled or converted to an async update
+- Every meeting should have designated notes and action items, shared within 24 hours in the relevant Notion project page
+- Cameras on is encouraged but not mandatory; audio-only participation for reasons of bandwidth or personal preference is fully accepted
+
+6. WRITING EFFECTIVE ASYNC MESSAGES
+Structure longer async messages using: Context (what's the situation), Ask (what specifically do you need from the reader), and Deadline (when do you need it by). Avoid vague requests like "thoughts?" without specifying what kind of input is being sought or by when.
+
+7. MULTI-TIME-ZONE MEETING SCHEDULING
+When scheduling meetings across the Austin, Bengaluru, and Lisbon time zones, use the shared "Fair Rotation" principle: recurring cross-regional meetings should rotate which region bears the early-morning or late-evening time slot, rather than always favoring headquarters' convenience. The scheduling assistant in Google Calendar flags meetings that fall outside 8 AM-6 PM local time for any invitee.
+
+8. GIVING AND RECEIVING FEEDBACK
+Constructive feedback on someone's work should be given directly to that person first, via Slack DM or 1-on-1, before being raised in a group setting — consistent with our Empathy value. Public recognition, by contrast, is encouraged to be shared openly in team channels or the #kudos channel.
+
+9. DOCUMENTATION STANDARDS
+Any decision affecting more than one team must be documented in Notion with: what was decided, who was involved, and why, within 48 hours of the decision being made. This prevents decisions from existing only in someone's memory or a Slack thread that gets buried.
+
+10. OUT-OF-OFFICE COMMUNICATION
+Set your Slack status and Google Calendar out-of-office status before any planned leave, including an auto-responder on email specifying your return date and who to contact in your absence. Failing to set these before a planned absence is treated as a minor process gap, addressed informally by your manager rather than through formal discipline.

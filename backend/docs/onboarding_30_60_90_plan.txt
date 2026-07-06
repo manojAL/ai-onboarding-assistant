@@ -1,0 +1,44 @@
+NOVAWAVE TECHNOLOGIES — FIRST 30/60/90 DAY ONBOARDING PLAN
+
+1. PURPOSE
+This document outlines what a new NovaWave employee should expect and accomplish during their first three months, and gives managers a structured framework for supporting new hires through this period.
+
+2. WEEK ONE: ORIENTATION
+Day 1: IT setup completion, laptop and account activation (see IT Setup Guide), welcome meeting with your manager, and completion of mandatory compliance training modules (Code of Conduct, Security Awareness, Anti-Harassment) via the Learning & Development portal.
+Day 2-3: Meet your immediate team members in 1-on-1 intro calls (typically 15-20 minutes each, scheduled by your manager), review your team's onboarding checklist in Notion, and begin the "NovaWave 101" self-paced course covering company history, products, and org structure.
+Day 4-5: Shadow a team member on their regular work, attend your first team standup, and complete benefits enrollment (see Benefits and Insurance Guide) before the 30-day deadline.
+
+3. DAYS 1-30: FOUNDATION
+Goals: understand your role's core responsibilities, meet key cross-functional partners, and complete initial small tasks assigned by your manager to build familiarity with tools and workflows.
+Milestones:
+- Complete all mandatory training modules
+- Meet with your manager weekly for 1-on-1s
+- Set initial 30-60-90 goals collaboratively with your manager, documented in the internal OKR tool
+- Complete the 30-Day Check-In survey sent automatically via NovaHR, covering onboarding experience, clarity of role expectations, and any blockers
+At the 30-day mark, your manager holds a formal 30-Day Review conversation covering early progress, resource needs, and adjustment of goals if necessary.
+
+4. DAYS 31-60: INTEGRATION
+Goals: take ownership of your first independent project or set of responsibilities, build working relationships beyond your immediate team, and begin contributing to team rituals (planning, retrospectives, reviews) with your own input rather than just observing.
+Milestones:
+- Deliver your first independent piece of work with manager review
+- Provide feedback in at least one team retrospective or planning session
+- Complete the Learning & Development "Role Foundations" course specific to your function (Engineering, Product, Sales, etc.)
+- 60-Day Check-In survey and manager conversation, focusing on integration into team culture and any process gaps observed
+This is also the point where cross-departmental introductions typically occur — your manager should schedule "coffee chat" intros with 2-3 people outside your immediate team, often facilitated through the internal "Donut" Slack bot which randomly pairs employees for informal chats.
+
+5. DAYS 61-90: FULL CONTRIBUTION
+Goals: operate with increasing independence, take on a moderately complex piece of work end-to-end, and demonstrate understanding of how your role connects to broader company goals.
+Milestones:
+- Lead or co-lead a project deliverable
+- Complete the formal 90-Day Performance Check-In with your manager, which factors into (but is separate from) the twice-yearly formal performance review cycle
+- Provide structured feedback on the onboarding process itself via the 90-Day Onboarding Retrospective survey, which feeds directly into improvements for future new hires
+- Transition off probationary status (see Employee Handbook) assuming performance and conduct expectations have been met
+
+6. MANAGER RESPONSIBILITIES DURING ONBOARDING
+Managers are expected to: assign an onboarding buddy (a peer, not the direct manager) within the first week, hold weekly 1-on-1s for the first 90 days, ensure the new hire's OKRs are set within the first 2 weeks, and submit all three check-in surveys (30/60/90) on time, tracked automatically by NovaHR with reminder notifications.
+
+7. ONBOARDING BUDDY PROGRAM
+Every new hire is paired with a buddy from their team (not their manager) who serves as an informal go-to resource for questions during the first 90 days — everything from "how do I book a meeting room" to "who should I talk to about X." Buddies receive a small stipend ($100) as recognition for this responsibility, processed automatically after the new hire's 90-day mark.
+
+8. RESOURCES
+All onboarding materials, checklists, and this document are maintained on the "New Hire Hub" page in the internal Notion workspace, linked from the NovaHR homepage under "Getting Started."

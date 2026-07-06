@@ -1,0 +1,41 @@
+NOVAWAVE TECHNOLOGIES — IT SETUP GUIDE
+
+1. BEFORE YOUR FIRST DAY
+You will receive an email from it-provisioning@novawave.example three business days before your start date containing your NovaWave email address and a temporary password. If you do not receive this email by the day before your start date, contact your recruiter immediately.
+
+2. HARDWARE
+New employees receive one of the following, based on role (specified in your offer letter):
+- Standard laptop package: 14-inch MacBook Pro (M-series chip), 16GB RAM, 512GB SSD
+- Engineering package: 16-inch MacBook Pro (M-series Pro chip), 32GB RAM, 1TB SSD
+- Windows alternative: Dell XPS 15, available on request for employees who prefer Windows
+All laptops ship pre-configured with company security software, VPN client, and standard applications already installed. Additional peripherals (external monitor, keyboard, mouse, headset) are shipped separately and typically arrive within 5 business days of your start date for remote employees, or are waiting at your desk for office-based employees.
+
+3. FIRST LOGIN STEPS
+Step 1: Power on your laptop and connect to Wi-Fi.
+Step 2: Log in using your NovaWave email and temporary password.
+Step 3: You will be prompted to set a permanent password meeting our complexity requirements (see Security Policy).
+Step 4: Set up multi-factor authentication (MFA) using the Okta Verify app — this is mandatory before you can access any internal system.
+Step 5: Install and sign into Slack, Google Workspace (Gmail, Calendar, Drive), Zoom, and the NovaHR portal using single sign-on (SSO) through Okta.
+
+4. VPN ACCESS
+NovaWave requires VPN connection (via the pre-installed Cloudflare WARP client) whenever accessing internal tools such as the customer database, internal wiki, or production systems, even when working from the office. The VPN connects automatically on laptop startup; if it fails to connect, restart the WARP client from the menu bar icon or contact it-support@novawave.example.
+
+5. SOFTWARE ACCESS REQUESTS
+Standard software (Slack, Google Workspace, Zoom, Notion) is provisioned automatically on day one. For role-specific software (e.g. Figma, GitHub, AWS console, Salesforce), submit a request through the IT Service Desk portal at itsupport.novawave.example, selecting your role from the dropdown to see recommended tools, or ask your manager which tools your team standardly uses. Approval typically takes 1 business day for standard tools and up to 3 business days for tools requiring budget approval.
+
+6. EMAIL AND CALENDAR
+Your email follows the format firstname.lastname@novawave.example. Calendar defaults to your local time zone as set in your employee profile; update this manually if you relocate. New employees are automatically added to the #general, #company-announcements, and their department's main Slack channel; team-specific channels are added by your manager during your first week.
+
+7. SECURITY SOFTWARE
+All laptops come with CrowdStrike endpoint protection pre-installed and running — do not disable it under any circumstances, as this is a compliance requirement. Automatic security updates are pushed weekly; you may be prompted to restart your laptop to apply them, and should do so within 24 hours of the prompt.
+
+8. REMOTE TROUBLESHOOTING
+For hardware issues while working remotely, the IT team offers a screen-share troubleshooting session (bookable via the Service Desk portal) as the first step. If hardware needs physical repair or replacement, IT will arrange a prepaid shipping label for you to send your device to the nearest regional office, along with a temporary loaner laptop shipped to you in advance where possible.
+
+9. OFFBOARDING NOTE
+Upon departure from NovaWave, all hardware must be returned within 10 business days using the prepaid shipping label provided by IT; access to all systems is revoked automatically at 11:59 PM on your last working day.
+
+10. IT SUPPORT CONTACTS
+General IT support: it-support@novawave.example, response within 4 business hours.
+Urgent/security issues: call the IT hotline at the number listed on the internal Service Desk portal, available 24/7.
+Password resets: self-service via the Okta portal, or contact IT support if locked out entirely.

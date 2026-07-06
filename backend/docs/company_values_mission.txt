@@ -1,0 +1,36 @@
+NOVAWAVE TECHNOLOGIES — COMPANY VALUES AND MISSION
+
+1. MISSION STATEMENT
+NovaWave's mission is to make distance irrelevant to great teamwork. We build tools that let distributed teams collaborate with the same ease, trust, and spontaneity as if they shared a physical office — without forcing anyone to sacrifice flexibility over where and how they work.
+
+2. VISION
+Within the next decade, we want NovaWave to be the default collaboration layer for knowledge work globally, in the same way that email became a default utility in the decades prior — invisible infrastructure that people rely on without thinking twice about it.
+
+3. OUR VALUES: COMET
+NovaWave's five core values are Curiosity, Ownership, Momentum, Empathy, and Transparency — together spelling COMET, reflecting our belief that good ideas should move fast and leave a visible trail others can follow and learn from.
+
+CURIOSITY
+We hire people who ask "why" and "what if" more than they ask "how do I do this correctly." We value questioning existing assumptions, even our own product decisions, over blindly following established process. Employees are encouraged to spend up to 10% of their time (roughly half a day per week) exploring ideas, tools, or approaches outside their immediate task list, formalized through our "Explore Fridays" program held on the first Friday of each month.
+
+OWNERSHIP
+We expect employees to treat problems they notice as their responsibility to raise, even if the problem technically belongs to another team. "That's not my job" is treated as a value violation, not a boundary-setting statement. Ownership also means following through: if you commit to a deadline, you either meet it or proactively communicate a delay well before it happens, not after.
+
+MOMENTUM
+We favor shipping an imperfect version and iterating quickly over waiting for a perfect version that never ships. Internally we say "done beats perfect, but done-and-broken beats neither" to capture the idea that speed matters, but not at the expense of basic quality or customer trust. Momentum also applies internally: we aim to make decisions within one week of a topic being raised, using the RAPID decision-making framework (Recommend, Agree, Perform, Input, Decide) for anything requiring cross-team input.
+
+EMPATHY
+We design products by first deeply understanding the frustration a customer is experiencing, not by starting with a feature idea and looking for a use case. Internally, empathy means assuming positive intent in disagreements, giving feedback with the goal of helping someone improve rather than being right, and being genuinely curious about teammates' lives outside of work.
+
+TRANSPARENCY
+Salary bands for every role and level are published internally and visible to all employees. Company financial health (revenue, runway, key metrics) is shared in a monthly all-hands meeting, recorded and available afterward for those in different time zones. Disagreements between teams are expected to be raised in open channels rather than resolved through private side conversations, except where personnel-sensitive matters require confidentiality.
+
+4. HOW VALUES ARE USED IN PRACTICE
+COMET values are one of four inputs to the twice-yearly performance review process (alongside goal achievement, peer feedback, and manager assessment). Promotions specifically require demonstrated strength in at least three of the five values, evaluated through examples provided in peer feedback.
+
+5. VALUES FEEDBACK AND EVOLUTION
+Like the rest of the company, our values are not fixed forever. Any employee can propose a change to COMET by submitting a written proposal with supporting rationale to the People team, which is reviewed annually each January alongside broader culture survey results from the prior year.
+
+6. CULTURE RITUALS
+- Monthly all-hands: company updates, Q&A with leadership, and a "COMET Shoutouts" segment recognizing employees who exemplified a value that month
+- Quarterly culture survey: anonymous survey measuring employee sentiment on each of the five values, results shared company-wide
+- Explore Fridays: monthly dedicated time for self-directed exploration, as described under Curiosity above

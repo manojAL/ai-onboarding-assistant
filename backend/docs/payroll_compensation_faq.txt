@@ -1,0 +1,37 @@
+NOVAWAVE TECHNOLOGIES — PAYROLL AND COMPENSATION FAQ
+
+1. WHEN DO I GET PAID?
+NovaWave runs payroll twice monthly, on the 15th and the last business day of each month. If either date falls on a weekend or public holiday, payment is processed on the preceding business day. Your first paycheck will typically arrive on the pay date following your start date, occasionally prorated if you start mid-cycle.
+
+2. HOW IS MY SALARY DETERMINED?
+NovaWave uses transparent salary bands published internally for every role and level, viewable by all employees on the Compensation page of NovaHR. Your specific salary within your band is determined by relevant experience, location (NovaWave uses regional cost-of-living adjustments for Austin, Bengaluru, Lisbon, and remote employees grouped into cost-of-living tiers), and interview performance calibration.
+
+3. WHAT IS A PAYSLIP AND HOW DO I ACCESS MINE?
+Your payslip is a detailed breakdown of your gross pay, deductions (taxes, benefits contributions, 401k), and net pay. Payslips are available on the same pay date each cycle under NovaHR > Payroll > My Payslips, downloadable as PDF for personal record-keeping.
+
+4. HOW DO RAISES WORK?
+Compensation adjustments are primarily considered during the October performance review cycle (see Employee Handbook), based on performance rating, market band adjustments, and internal equity review. Off-cycle raises can occur for promotions or significant role changes but are not standard practice outside the annual cycle.
+
+5. WHAT IS THE BONUS STRUCTURE?
+Employees in Sales roles are on a commission-based variable compensation plan detailed individually in their offer letter and updated annually. Non-sales employees are eligible for an annual company performance bonus, targeted at 10% of base salary for individual contributors and higher percentages for management and leadership roles, paid out in December based on both company performance against annual targets and individual contribution.
+
+6. HOW DOES EQUITY VESTING WORK?
+As detailed in the Benefits and Insurance Guide, equity grants vest over 4 years with a 1-year cliff. You can view your vesting schedule and exercise options anytime through the Carta platform, linked from NovaHR.
+
+7. WHAT TAX FORMS DO I NEED TO SUBMIT?
+US-based employees complete a W-4 form during onboarding via NovaHR; international employees complete the region-appropriate equivalent (e.g. TDS declarations for India-based employees). Tax withholding elections can be updated at any time through the Payroll section of NovaHR, though changes take one full pay cycle to apply.
+
+8. HOW DO EXPENSE REIMBURSEMENTS WORK?
+Business expenses are submitted through Expensify with itemized receipts for any amount over $25. Approved expenses are reimbursed on the next payroll cycle following approval, typically within 15 business days of submission. Common reimbursable categories include the home office stipend, wellness stipend, learning stipend, and approved travel expenses.
+
+9. WHAT HAPPENS TO MY PAY IF I TAKE LEAVE?
+Paid leave categories (vacation, sick, parental, bereavement — see Leave and Attendance Policy) do not affect your regular pay; you continue to receive your normal salary during these periods. Unpaid leave of absence results in a prorated deduction for the unpaid days, calculated and reflected automatically in the relevant payslip.
+
+10. WHO DO I CONTACT FOR PAYROLL ISSUES?
+For payroll discrepancies, missing payments, or tax form questions, contact payroll@novawave.example, with a typical response time of 2 business days. For salary band or compensation philosophy questions, contact your manager first, who can escalate to the People team if needed.
+
+11. DIRECT DEPOSIT AND BANKING DETAILS
+Banking information for direct deposit is entered during onboarding through NovaHR's secure Payroll setup flow, encrypted and never visible to managers or non-Payroll staff. Changes to banking details must be submitted at least 5 business days before the next pay date to take effect for that cycle.
+
+12. INTERNATIONAL EMPLOYEE PAYROLL
+Employees outside the United States are paid through NovaWave's Employer of Record (EOR) partner, Deel, which handles local tax compliance and currency conversion. EOR-processed employees should direct payroll questions to both payroll@novawave.example and the Deel employee portal for fastest resolution.

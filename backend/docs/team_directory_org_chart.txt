@@ -1,0 +1,62 @@
+NOVAWAVE TECHNOLOGIES — TEAM DIRECTORY AND ORG CHART
+
+1. EXECUTIVE LEADERSHIP TEAM
+- Elena Cross — Chief Executive Officer and Co-Founder. Based in Austin. Focus areas: company strategy, fundraising, board relations.
+- Marcus Idowu — Chief Technology Officer and Co-Founder. Based in Austin. Oversees Engineering, Infrastructure, and Security.
+- Priya Raghunathan — Chief Product Officer. Based in Bengaluru. Oversees Product Management and Product Design.
+- Daniel Ferreira — Chief Revenue Officer. Based in Lisbon. Oversees Sales, Customer Success, and Partnerships.
+- Sarah Kim — Chief People Officer. Based in Austin. Oversees People Operations, Talent Acquisition, and Learning & Development.
+- Tomas Nowak — Chief Financial Officer. Based remotely from Warsaw. Oversees Finance, Legal, and Procurement.
+
+2. DEPARTMENT STRUCTURE
+
+Engineering (reports to CTO Marcus Idowu)
+- Platform Team — builds and maintains core infrastructure, led by Engineering Director Wei Zhang
+- Product Engineering Team — builds customer-facing features, split into three squads (Collaboration, Search, Integrations), each led by an Engineering Manager
+- DevOps & Reliability Team — manages deployment pipelines and uptime, led by Engineering Manager Fatima Al-Rashid
+
+Product (reports to CPO Priya Raghunathan)
+- Product Management — organized by product area, mirroring the Engineering squads
+- Product Design (UX/UI) — led by Design Director Lucas Bianchi
+- Product Research — led by Senior Researcher Aiko Tanaka, conducts user interviews and usability testing
+
+Sales & Customer Success (reports to CRO Daniel Ferreira)
+- Enterprise Sales — handles accounts above 500 seats, led by VP Sales Rachel Osei
+- Mid-Market Sales — handles accounts of 50-500 seats
+- Customer Success — post-sale account management and renewals, led by Director of Customer Success Jordan Lee
+- Partnerships — manages reseller and technology partner relationships
+
+People Team (reports to CPO Sarah Kim)
+- Talent Acquisition — recruiting and hiring, led by Head of Talent Nina Petrova
+- People Operations — handles benefits, payroll coordination, and HR systems (NovaHR), led by People Ops Manager Carlos Mendez
+- Learning & Development — internal training programs, led by L&D Manager Grace Adeyemi
+
+Finance & Legal (reports to CFO Tomas Nowak)
+- Finance — accounting, FP&A, payroll processing
+- Legal — contracts, compliance, IP, led by General Counsel Helena Brandt
+- Procurement — vendor management and purchasing approvals
+
+3. HOW TO FIND SOMEONE
+The full, always-current org chart with photos, roles, and reporting lines is available at org.novawave.example, synced automatically from the NovaHR employee database. This document provides a general snapshot but the live org chart should be treated as the source of truth, since team structures evolve.
+
+4. WHO TO CONTACT FOR WHAT
+- IT issues: it-support@novawave.example
+- Benefits questions: benefits@novawave.example
+- Payroll questions: payroll@novawave.example
+- General HR/People questions: peopleteam@novawave.example
+- Security incidents: security@novawave.example
+- Facilities/office issues: facilities@novawave.example (Austin, Bengaluru, Lisbon office managers listed individually on the internal wiki)
+
+5. REGIONAL OFFICE LOCATIONS
+- Austin, Texas (HQ) — 512 Congress Ave, Suite 400
+- Bengaluru, India — Prestige Tech Park, Block C
+- Lisbon, Portugal — Avenida da Liberdade 180
+Remote employees are grouped administratively under whichever regional office matches their time zone for HR and payroll purposes, indicated in their NovaHR profile under "Home Office Region."
+
+6. SLACK CHANNEL DIRECTORY
+- #company-announcements — company-wide news, read-only for most employees
+- #general — casual company-wide chat
+- #ask-it — IT questions and requests
+- #ask-people-team — HR and benefits questions
+- #random — off-topic, memes, casual conversation
+- Department-specific channels (e.g. #eng-platform, #sales-enterprise) are joined automatically based on your team assignment in NovaHR.
