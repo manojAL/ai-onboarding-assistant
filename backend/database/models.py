@@ -7,6 +7,7 @@ as JSON with no extra transformation.
 
 import json
 import uuid
+import config
 from database.db import get_connection
 
 
@@ -19,6 +20,55 @@ def create_session(title="New chat"):
     conn.commit()
     conn.close()
     return {"id": session_id, "title": title, "messages": []}
+
+
+def session_exists(session_id):
+    conn = get_connection()
+    row = conn.execute("SELECT 1 FROM sessions WHERE id = ?", (session_id,)).fetchone()
+    conn.close()
+    return row is not None
+
+
+def update_session_title_if_default(session_id, first_user_text):
+    """Set a concise session title from the first message if still 'New chat'."""
+    conn = get_connection()
+    row = conn.execute("SELECT title FROM sessions WHERE id = ?", (session_id,)).fetchone()
+    if not row or row["title"] != "New chat":
+        conn.close()
+        return row["title"] if row else None
+
+    cleaned = " ".join(first_user_text.strip().split())
+    new_title = cleaned[:44].rstrip() + ("…" if len(cleaned) > 44 else "")
+    if not new_title:
+        new_title = "New chat"
+
+    conn.execute("UPDATE sessions SET title = ? WHERE id = ?", (new_title, session_id))
+    conn.commit()
+    conn.close()
+    return new_title
+
+
+def delete_session(session_id):
+    """Delete a session, its messages, and any linked tasks."""
+    conn = get_connection()
+    row = conn.execute("SELECT 1 FROM sessions WHERE id = ?", (session_id,)).fetchone()
+    if not row:
+        conn.close()
+        return False
+
+    task_rows = conn.execute(
+        "SELECT task_id FROM messages WHERE session_id = ? AND task_id IS NOT NULL",
+        (session_id,),
+    ).fetchall()
+    task_ids = [r["task_id"] for r in task_rows]
+
+    conn.execute("DELETE FROM messages WHERE session_id = ?", (session_id,))
+    for task_id in task_ids:
+        conn.execute("DELETE FROM tasks WHERE id = ?", (task_id,))
+    conn.execute("DELETE FROM sessions WHERE id = ?", (session_id,))
+    conn.commit()
+    conn.close()
+    return True
 
 
 def get_all_sessions():
@@ -37,7 +87,7 @@ def get_all_sessions():
 
 # ---------- MESSAGES ----------
 
-def save_message(session_id, role, text=None, task=None):
+def save_message(session_id, role, text=None, task=None, sources=None):
     """
     task, if provided, is a dict: {type, title, status, readOnly, fields}
     Saves the task row first (if present), then the message row linking to it.
@@ -45,6 +95,7 @@ def save_message(session_id, role, text=None, task=None):
     """
     message_id = str(uuid.uuid4())
     task_id = None
+    sources_json = json.dumps(sources) if sources else None
 
     conn = get_connection()
 
@@ -64,8 +115,9 @@ def save_message(session_id, role, text=None, task=None):
         )
 
     conn.execute(
-        "INSERT INTO messages (id, session_id, role, text, task_id) VALUES (?, ?, ?, ?, ?)",
-        (message_id, session_id, role, text, task_id),
+        """INSERT INTO messages (id, session_id, role, text, task_id, sources_json)
+           VALUES (?, ?, ?, ?, ?, ?)""",
+        (message_id, session_id, role, text, task_id, sources_json),
     )
     conn.commit()
     conn.close()
@@ -75,6 +127,8 @@ def save_message(session_id, role, text=None, task=None):
         message["text"] = text
     if task:
         message["task"] = {**task, "id": task_id}
+    if sources:
+        message["sources"] = sources
     return message
 
 
@@ -91,10 +145,34 @@ def get_messages_for_session(session_id):
             message["text"] = row["text"]
         if row["task_id"]:
             message["task"] = get_task(row["task_id"])
+        if row["sources_json"]:
+            try:
+                parsed_sources = json.loads(row["sources_json"])
+                if parsed_sources:
+                    message["sources"] = parsed_sources
+            except json.JSONDecodeError:
+                pass
         messages.append(message)
 
     conn.close()
     return messages
+
+
+def get_recent_chat_history(session_id, limit=config.MAX_HISTORY_MESSAGES):
+    """Return recent conversation turns formatted as LLM chat messages."""
+    conn = get_connection()
+    rows = conn.execute(
+        """SELECT role, text FROM messages
+           WHERE session_id = ? AND text IS NOT NULL AND TRIM(text) != ''
+           ORDER BY created_at DESC LIMIT ?""",
+        (session_id, limit),
+    ).fetchall()
+    conn.close()
+
+    return [
+        {"role": row["role"], "content": row["text"]}
+        for row in reversed(rows)
+    ]
 
 
 # ---------- TASKS ----------
@@ -133,6 +211,8 @@ def get_task_by_message_id(message_id):
     if not row or not row["task_id"]:
         return None
     task = get_task(row["task_id"])
+    if not task:
+        return None
     task["id"] = row["task_id"]
     return task
 

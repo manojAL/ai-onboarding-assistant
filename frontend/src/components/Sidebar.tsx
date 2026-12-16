@@ -1,4 +1,4 @@
-import { MessageSquare, Plus, X, Sparkles } from "lucide-react"
+import { MessageSquare, Plus, Trash2, X, Sparkles } from "lucide-react"
 import type { Session } from "../types"
 
 export default function Sidebar({
@@ -7,6 +7,7 @@ export default function Sidebar({
   open,
   onSelect,
   onNew,
+  onDelete,
   onClose,
 }: {
   sessions: Session[]
@@ -14,6 +15,7 @@ export default function Sidebar({
   open: boolean
   onSelect: (id: string) => void
   onNew: () => void
+  onDelete: (id: string) => void
   onClose: () => void
 }) {
   return (
@@ -63,18 +65,33 @@ export default function Sidebar({
         <nav className="mt-4 flex-1 space-y-1 overflow-y-auto px-3 pb-4">
           <p className="px-2 pb-1 text-xs font-medium uppercase tracking-wide text-slate-400">History</p>
           {sessions.map((session) => (
-            <button
+            <div
               key={session.id}
-              onClick={() => onSelect(session.id)}
-              className={`flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-left text-sm transition-colors ${
+              className={`group flex items-center gap-1 rounded-lg pr-1 transition-colors ${
                 session.id === activeId
-                  ? "bg-indigo-50 font-medium text-indigo-700"
+                  ? "bg-indigo-50 text-indigo-700"
                   : "text-slate-600 hover:bg-slate-50"
               }`}
             >
-              <MessageSquare size={16} className="shrink-0" />
-              <span className="truncate">{session.title}</span>
-            </button>
+              <button
+                onClick={() => onSelect(session.id)}
+                className={`flex min-w-0 flex-1 items-center gap-2 px-2.5 py-2 text-left text-sm ${
+                  session.id === activeId ? "font-medium" : ""
+                }`}
+              >
+                <MessageSquare size={16} className="shrink-0" />
+                <span className="truncate">{session.title}</span>
+              </button>
+              <button
+                type="button"
+                aria-label={`Delete ${session.title}`}
+                title="Delete chat"
+                onClick={() => onDelete(session.id)}
+                className="rounded p-1 text-slate-400 opacity-0 transition-opacity hover:bg-rose-50 hover:text-rose-600 group-hover:opacity-100 focus:opacity-100"
+              >
+                <Trash2 size={14} />
+              </button>
+            </div>
           ))}
         </nav>
       </aside>

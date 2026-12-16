@@ -23,3 +23,17 @@ OPENWEATHER_API_KEY_NOTE = "Get a free key at https://openweathermap.org/api"
 
 # --- Database ---
 DB_PATH = os.path.join(BASE_DIR, "database", "onboarding.db")
+
+# --- Chat & Validation ---
+MAX_MESSAGE_LENGTH = 2000
+MAX_SESSION_TITLE_LENGTH = 80
+MAX_HISTORY_MESSAGES = 8
+
+# --- Rate Limiting (requests per window_seconds, per client IP) ---
+RATE_LIMIT_ENABLED = True
+RATE_LIMITS = {
+    "chat": (15, 60),
+    "sessions_write": (10, 60),
+    "tasks": (20, 60),
+    "default": (60, 60),
+}

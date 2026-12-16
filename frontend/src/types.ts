@@ -37,6 +37,8 @@ export interface Message {
   role: Role
   text?: string
   task?: Task
+  sources?: string[]
+  session_title?: string
 }
 
 export interface Session {

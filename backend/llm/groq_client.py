@@ -20,16 +20,21 @@ def get_client():
     return _client
 
 
-def ask_llm(prompt):
+def ask_llm(prompt_or_messages):
     """
-    Sends the prompt + tool definitions to Groq.
+    Sends the prompt (or chat messages list) + tool definitions to Groq.
     Returns a dict: either {"type": "text", "content": "..."}
     or {"type": "tool_call", "name": "...", "arguments": {...}}
     """
+    if isinstance(prompt_or_messages, str):
+        messages = [{"role": "user", "content": prompt_or_messages}]
+    else:
+        messages = prompt_or_messages
+
     try:
         response = get_client().chat.completions.create(
             model=config.GROQ_MODEL,
-            messages=[{"role": "user", "content": prompt}],
+            messages=messages,
             tools=TOOLS,
         )
     except BadRequestError:
@@ -38,7 +43,7 @@ def ask_llm(prompt):
         # instead of a crashed request.
         response = get_client().chat.completions.create(
             model=config.GROQ_MODEL,
-            messages=[{"role": "user", "content": prompt}],
+            messages=messages,
         )
         return {"type": "text", "content": response.choices[0].message.content}
 
